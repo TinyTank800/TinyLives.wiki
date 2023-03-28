@@ -5,7 +5,7 @@ I highly recommend you read the [Getting Started](https://github.com/TinyTank800
 
 Still having issues after using the Getting Started? Try out the [FAQ](https://github.com/TinyTank800/TinyLives/wiki/FAQ) and see if anything there can help you solve your issue.
 
-Still not sure what your issue is? Try out the Discord Support inside the links section below and ask your question there!
+Still not sure what your issue is? Try out the [Discord Support](https://github.com/TinyTank800/TinyLives/wiki#discord-support) inside the links section below and ask your question there!
 
 # Links
 ## **Discord Support**
