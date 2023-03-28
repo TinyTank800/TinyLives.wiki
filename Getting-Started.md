@@ -169,3 +169,103 @@ This concludes the editing of Config.yml. You can make any other changes you lik
 
 # _Step 5_. Setting Life prefix's and colors
 
+Now inside the **Lives.yml.**
+Make sure to add a number section for **each** life you have. The config comes setup for 0-6 lives.
+
+### Settings
+**Disable Life Prefix's** - Will disable the plugin from changing a player display name to show the prefix.
+
+### Lives
+**Endless** - This is used for when someone has tinylives.endless or if you are opped and forgot to disable the permission for yourself. This means you have infinite lives.
+
+**0** - This is used for dead players or people with no lives.
+
+**1-Infinite** - Used for each corresponding life.
+
+### Life settings
+**Prefix** - This is the string that gets attached to the players name ex: {3} TinyTank800
+
+**Color** - The color code used for each life. Colors found [here](https://www.digminecraft.com/lists/color_list_pc.php)
+
+**TP** - This is the location each life teleports to on death. Only used if enabled in config.
+
+**Commands** - Commands that get ran on death of that life. These run through console and support [Placeholder Api](https://www.spigotmc.org/resources/placeholderapi.6245/) if you want to do a player use ```%tinylives_player_raw%```
+
+**Start PVP** - Can the player start pvp with others on this life? Only used if enabled in config.
+
+**Fight Back** - Can the player fight back in pvp on this life? Only used if enabled in config.
+```YAML
+disable-life-prefixs: false
+lives:
+  endless:
+    prefix: '&8*Endless*'
+    color: '&8'
+    tp:
+      x: 100
+      y: 100
+      z: 100
+  '0':
+    prefix: '&7*DEAD*'
+    color: '&7'
+    tp:
+      x: 100
+      y: 100
+      z: 100
+  '1':
+    prefix: '&7{&c1&7}'
+    color: '&c'
+    startpvp: true
+    fightback: true
+    tp:
+      x: 200
+      y: 200
+      z: 200
+    commands:
+    - say hi
+  '2':
+    prefix: '&7{&62&7}'
+    color: '&6'
+    startpvp: true
+    fightback: true
+    tp:
+      x: 300
+      y: 300
+      z: 300
+  '3':
+    prefix: '&7{&a3&7}'
+    color: '&a'
+    startpvp: true
+    fightback: true
+    tp:
+      x: 400
+      y: 400
+      z: 400
+  '4':
+    prefix: '&7{&24&7}'
+    color: '&a'
+    startpvp: true
+    fightback: true
+    tp:
+      x: 400
+      y: 400
+      z: 400
+  '5':
+    prefix: '&7{&25&7}'
+    color: '&a'
+    startpvp: true
+    fightback: true
+    tp:
+      x: 400
+      y: 400
+      z: 400
+  '6':
+    prefix: '&7{&26&7}'
+    color: '&a'
+    startpvp: true
+    fightback: true
+    tp:
+      x: 400
+      y: 400
+      z: 400
+```
+Now that you have done all of that you can now restart the server to get the new settings working and then start playing!
