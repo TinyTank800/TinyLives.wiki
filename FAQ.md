@@ -1,3 +1,6 @@
+Frequently Asked Questions About Tiny Lives
+***
+
 # Why does my name have Endless next to it?
 
 This is because you are opped or have the permission tinylives.endless. You will need a permission plugin like [LuckPerms](https://luckperms.net/) to control your perms and disable this for yourself. To do so use ```/LP USER (YOURNAME) PERMISSION SET TINYLIVES.ENDLESS FALSE```
