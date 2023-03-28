@@ -3,6 +3,10 @@
 # **Where to start**
 I highly recommend you read the [Getting Started](https://github.com/TinyTank800/TinyLives/wiki/Getting-Started) to find a basic setup and walkthrough of the plugin. This will help you get up and running smoothly without getting lost!
 
+Still having issues after using the Getting Started? Try out the [FAQ](https://github.com/TinyTank800/TinyLives/wiki/FAQ) and see if anything there can help you solve your issue.
+
+Still not sure what your issue is? Try out the Discord Support inside the links section below and ask your question there!
+
 # Links
 ## **Discord Support**
 You can join the discord server for support [here](https://discord.com/invite/JFQK2aQNXr). This is the main and fastest way to receive support for the plugin.
