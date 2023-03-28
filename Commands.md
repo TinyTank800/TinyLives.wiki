@@ -4,7 +4,7 @@
 
 # Used Commands
 
-**/TinyLives help **- Lists all commands
+**/TinyLives help** - Lists all commands
 
 **/TinyLives reload** - Used to reload any changes to your configs.
 ```Permission: tinylives.reload```
