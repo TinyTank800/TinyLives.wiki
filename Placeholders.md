@@ -36,5 +36,5 @@ _Any placeholder you can use with tiny lives. REQUIRES PLACEHOLDER API_
 **%tinylives_info_hour%** - Returns the amount of time left to a reset/add life/or respawn in hours
 ```Example: 2```
 
-**%tinylives_info_days%** - Returns the amount of time left to a reset/add life/or respawn in days
+**%tinylives_info_day%** - Returns the amount of time left to a reset/add life/or respawn in days
 ```Example: 3```
