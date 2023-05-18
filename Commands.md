@@ -36,6 +36,9 @@
 **/TinyLives removeextralife (player) (amount)** - Removes 1 or specified extra lives from specific player if enabled in config.
 ```Permission: tinylives.removeextralife```
 
+**/TinyLives assassin (player)** - If manual assassin is set then it will make that player an assassin or if random is set it will set a random player.
+```Permission: tinylives.assassin```
+
 **/TinyLives debug** - Turns on/off debug mode.
 ```Permission: tinylives.debug```
 
